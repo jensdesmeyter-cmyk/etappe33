@@ -1,8 +1,8 @@
 {
   "title": "Lunch",
   "menuTitle": "Lunch Menu",
-  "menuText": "Kaaskroket\nOF\nSoep van de dag\n***\nHespenrolletjes met witloof\nOF\nZeetong à la meunière\n***\nKoffie of thee",
+  "menuText": "Kroket van wild\nOF\nSoep van de dag\n***\nKonijn op grootmoeders wijze\nOF\nScampibrochette met verse tartaar\n***\nKoffie of thee",
   "price": "€26 p.p.",
-  "allergens": "Voor allergenen info kunt u terecht bij ons personeel",
-  "nolunch": "Geen lunch menu op zondag"
+  "nolunch": "Geen lunch menu op zondag",
+  "allergens": "Voor allergenen info kunt u terecht bij ons personeel"
 }
